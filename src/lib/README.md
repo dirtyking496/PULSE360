@@ -1,0 +1,1 @@
+The Supabase client is intentionally optional until environment variables are configured. Never include service-role keys or OAuth secrets in client-side variables.
